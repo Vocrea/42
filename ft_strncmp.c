@@ -6,7 +6,7 @@
 /*   By: zho <zho@student.42singapore.sg>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/16 15:06:22 by zho               #+#    #+#             */
-/*   Updated: 2024/05/16 19:00:33 by zho              ###   ########.fr       */
+/*   Updated: 2024/05/19 21:22:42 by zho              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,8 @@
 int	strncmp(const char *s1, const char *s2, size_t n)
 {
 	size_t	i;
-	int		diff;
 
 	i = 0;
-	diff = 0;
 	if (n < 1)
 	{
 		return (0);
@@ -27,9 +25,9 @@ int	strncmp(const char *s1, const char *s2, size_t n)
 	{
 		if (s1[i] != s2[i])
 		{
-			diff += (s1[i] - s2[i]);
+			return (s1[i] - s2[i]);
 		}
 		i++;
 	}
-	return (diff);
+	return (0);
 }
