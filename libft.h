@@ -6,7 +6,7 @@
 /*   By: zho <zho@student.42singapore.sg>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/13 17:29:52 by zho               #+#    #+#             */
-/*   Updated: 2024/05/25 05:43:36 by zho              ###   ########.fr       */
+/*   Updated: 2024/05/26 05:28:46 by zho              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,9 @@ void	*memcpy(void *dest, const void *scr, size_t n);
 void	*memmove(void *dest, const void *scr, size_t n);
 void	*memset(void *s, int c, size_t n);
 void	ft_putchar_fd(char c, int fd);
+void	ft_putendl_fd(char *s, int fd);
+void	ft_putnbr_fd(int n, int fd);
+void	ft_putstr_fd(char *s, int fd);
 char	**ft_split(char const *s, char c);
 char	*strchr(const char *str, int c);
 char	*strdup(const char *s);
@@ -48,9 +51,5 @@ char	*ft_strtrim(char const *s1, char const *set);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 int		tolower(int c);
 int		toupper(int c);
-
-void	ft_putstr_fd(char *s, int fd);
-void	ft_putstr_fd(char *s, int fd);
-void	ft_putstr_fd(char *s, int fd);
 
 #endif
