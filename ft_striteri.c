@@ -6,7 +6,7 @@
 /*   By: zho <zho@student.42singapore.sg>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/05/25 01:57:40 by zho               #+#    #+#             */
-/*   Updated: 2024/05/25 05:42:32 by zho              ###   ########.fr       */
+/*   Updated: 2024/05/25 11:25:20 by zho              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,10 +17,6 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 	int	i;
 
 	i = 0;
-	if (*s == '\0')
-	{
-		return (NULL);
-	}
 	while (s[i] != '\0')
 	{
 		f(i, s);
