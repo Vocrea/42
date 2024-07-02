@@ -6,7 +6,7 @@
 /*   By: zho <zho@student.42singapore.sg>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/18 21:32:24 by zho               #+#    #+#             */
-/*   Updated: 2024/07/01 22:52:52 by zho              ###   ########.fr       */
+/*   Updated: 2024/07/02 07:58:08 by zho              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@
 # include <unistd.h>
 
 # ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 42
+#  define BUFFER_SIZE 1
 # endif
 
 void	*ft_freeall(char *buffer, char *storage);

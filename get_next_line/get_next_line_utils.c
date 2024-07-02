@@ -6,7 +6,7 @@
 /*   By: zho <zho@student.42singapore.sg>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/06/18 21:32:05 by zho               #+#    #+#             */
-/*   Updated: 2024/07/02 00:15:36 by zho              ###   ########.fr       */
+/*   Updated: 2024/07/02 07:57:58 by zho              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,10 @@ char	*ft_strdup(const char *s)
 	len = 0;
 	while (s[len] != '\n' && s[len] != '\0')
 		len++;
-	ptr = (char *)malloc((len + 2) * sizeof(char));
+	if (s[len] == '\n')
+		ptr = (char *)malloc((len + 2) * sizeof(char));
+	else
+		ptr = (char *)malloc((len + 1) * sizeof(char));
 	if (ptr == NULL)
 		return (NULL);
 	while (i <= len)
@@ -56,7 +59,8 @@ char	*ft_strdup(const char *s)
 		ptr[i] = s[i];
 		i++;
 	}
-	ptr[i] = '\0';
+	if (s[len] == '\n')
+		ptr[i] = '\0';
 	return (ptr);
 }
 
